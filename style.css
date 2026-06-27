@@ -1,0 +1,138 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #e9ecef;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Header Section - Fix Karyu Chhe */
+header {
+    background: linear-gradient(135deg, #0077b6, #0096c7);
+    color: white;
+    text-align: center;
+    padding: 25px 20px 30px 20px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin: 0 0 10px 0;
+}
+
+header p {
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+
+/* Navigation Bar */
+nav {
+    background: #023e8a;
+    padding: 12px 10px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+}
+
+nav a {
+    color: white;
+    margin: 0 12px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1rem;
+    display: inline-block;
+    padding: 5px 0;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #90e0ef;
+    border-bottom: 2px solid #90e0ef;
+}
+
+/* All Sections */
+section {
+    background: white;
+    margin: 25px 15px;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+h2 {
+    color: #0077b6;
+    margin-bottom: 15px;
+    border-bottom: 3px solid #caf0f8;
+    padding-bottom: 8px;
+    font-size: 1.8rem;
+}
+
+/* Skills List */
+ul {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+ul li {
+    background: #f1faff;
+    margin: 8px 0;
+    padding: 10px 15px;
+    border-left: 4px solid #0077b6;
+    border-radius: 5px;
+    font-weight: 500;
+}
+
+/* Project Card */
+.project {
+    background: #f8f9fa;
+    border-left: 5px solid #0077b6;
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 10px;
+}
+
+.project h3 {
+    color: #023e8a;
+    margin-bottom: 8px;
+}
+
+/* Contact Section */
+#contact p {
+    font-size: 1.1rem;
+    margin: 10px 0;
+}
+
+#contact strong {
+    color: #023e8a;
+}
+
+/* Footer */
+footer {
+    background: #03045e;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 30px;
+    font-size: 0.9rem;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 2rem;
+    }
+    nav a {
+        margin: 0 6px;
+        font-size: 0.9rem;
+    }
+    section {
+        margin: 15px 10px;
+        padding: 20px;
+    }
+}
